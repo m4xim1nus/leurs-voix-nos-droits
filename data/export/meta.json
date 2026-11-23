@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-23T15:24:04+00:00",
+ "genere_le": "2026-11-23T15:57:04+00:00",
  "sources": {
   "an_scrutins_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
@@ -10,10 +10,10 @@
   },
   "an_dossiers_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
-   "last_modified": "Mon, 23 Nov 2026 09:16:43 GMT",
-   "taille": 11329689,
-   "sha256": "8d2c82890eb658bb5f099cf3330e212688d7a1b778e460551b4983684e5571c9",
-   "telecharge_le": "2026-11-23T14:39:53+00:00"
+   "last_modified": "Mon, 23 Nov 2026 11:16:40 GMT",
+   "taille": 11331831,
+   "sha256": "58562e166aa9c5f618b94fc5bf0fca77414930a8a4dc42f4a547bb078a7d65e4",
+   "telecharge_le": "2026-11-23T15:55:12+00:00"
   },
   "an_amendements_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip",
