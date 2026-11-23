@@ -1,26 +1,26 @@
 {
- "genere_le": "2026-11-21T13:28:04+00:00",
+ "genere_le": "2026-11-23T15:24:04+00:00",
  "sources": {
   "an_scrutins_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-   "last_modified": "Sat, 21 Nov 2026 05:27:07 GMT",
+   "last_modified": "Mon, 23 Nov 2026 11:26:54 GMT",
    "taille": 31188923,
-   "sha256": "3384e4c8cbddf1f03d88727885e127c900c1763033bf16fb5944c612b4b3ac6f",
-   "telecharge_le": "2026-11-21T13:26:46+00:00"
+   "sha256": "5da5be16c9d29977da6f78ae169015a6b1be4e38c372c72f548f35ca3d9ed754",
+   "telecharge_le": "2026-11-23T14:39:52+00:00"
   },
   "an_dossiers_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
-   "last_modified": "Sat, 21 Nov 2026 09:16:44 GMT",
-   "taille": 11329531,
-   "sha256": "84732a76bff63678cc4f3df64b384fe2e2ac2fd30c6844bc282de25813daec13",
-   "telecharge_le": "2026-11-21T13:26:47+00:00"
+   "last_modified": "Mon, 23 Nov 2026 09:16:43 GMT",
+   "taille": 11329689,
+   "sha256": "8d2c82890eb658bb5f099cf3330e212688d7a1b778e460551b4983684e5571c9",
+   "telecharge_le": "2026-11-23T14:39:53+00:00"
   },
   "an_amendements_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip",
-   "last_modified": "Mon, 16 Nov 2026 09:24:13 GMT",
-   "taille": 363977682,
-   "sha256": "07ce0cdbc3d1292ffa9387104f10877ee887cfae04a8c5ec5491f34129eb382a",
-   "telecharge_le": "2026-11-16T12:50:41+00:00"
+   "last_modified": "Mon, 23 Nov 2026 09:26:11 GMT",
+   "taille": 366633902,
+   "sha256": "bc3826387cb0b7c54dc4ad017b648a40c8a32a6572d854987c7fc2e22f588948",
+   "telecharge_le": "2026-11-23T14:40:13+00:00"
   },
   "an_scrutins_16": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/16/loi/scrutins/Scrutins.json.zip",
@@ -46,45 +46,45 @@
   },
   "an_amo": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
-   "last_modified": "Mon, 16 Nov 2026 01:34:47 GMT",
-   "taille": 13737126,
-   "sha256": "57e780b032eed7e5cd4a329d0f101ec12d24cf3e1c27fcf7a0fb2c688d42525a",
-   "telecharge_le": "2026-11-16T13:32:47+00:00"
+   "last_modified": "Mon, 23 Nov 2026 01:34:37 GMT",
+   "taille": 13743355,
+   "sha256": "0dc4613b282c4818c47fd8a7e5553d970fb62467354f6bb46a7190d1e2195960",
+   "telecharge_le": "2026-11-23T15:22:20+00:00"
   },
   "an_agenda_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
-   "last_modified": "Sat, 21 Nov 2026 05:40:54 GMT",
-   "taille": 8862875,
-   "sha256": "08e7c12b368284f3297e4754ef231e77e25686b9ef431cf85c324659d2916399",
-   "telecharge_le": "2026-11-21T13:27:01+00:00"
+   "last_modified": "Mon, 23 Nov 2026 11:41:00 GMT",
+   "taille": 8863835,
+   "sha256": "76ca39b6f47de2c57d787e6bbde3ee225f2e0622509bedb49471579b92a3c7b7",
+   "telecharge_le": "2026-11-23T15:22:31+00:00"
   },
   "senat_dosleg": {
    "url": "https://data.senat.fr/data/dosleg/dosleg.zip",
-   "last_modified": "Sat, 21 Nov 2026 02:33:16 GMT",
-   "taille": 16291469,
-   "sha256": "09caf89b27a6fd538635cba052d8d4f3b6547e6cacc28ed68f5ec1f6cc1967a8",
-   "telecharge_le": "2026-11-21T13:27:13+00:00"
+   "last_modified": "Mon, 23 Nov 2026 02:57:28 GMT",
+   "taille": 16291484,
+   "sha256": "44e8c25e727bf3c9a5cdbd4e9d281c39ead74ad6be3a72100cefbf5cd10180b2",
+   "telecharge_le": "2026-11-23T15:22:46+00:00"
   },
   "senat_senateurs": {
    "url": "https://data.senat.fr/data/senateurs/ODSEN_GENERAL.csv",
-   "last_modified": "Sat, 21 Nov 2026 02:55:39 GMT",
+   "last_modified": "Mon, 23 Nov 2026 03:19:17 GMT",
    "taille": 443302,
    "sha256": "365ec05e8c8a60147e6af4e5ffcc4dff133351af50968cd6f611bba585f24b0c",
-   "telecharge_le": "2026-11-21T13:27:14+00:00"
+   "telecharge_le": "2026-11-23T15:22:46+00:00"
   },
   "senat_groupes": {
    "url": "https://data.senat.fr/data/senateurs/ODSEN_HISTOGROUPES.csv",
-   "last_modified": "Sat, 21 Nov 2026 02:55:39 GMT",
+   "last_modified": "Mon, 23 Nov 2026 03:19:17 GMT",
    "taille": 567638,
    "sha256": "3536d433c802a3859226e66724a9e5f9afa9f597eb8c8bde3ef49075ea7624e7",
-   "telecharge_le": "2026-11-21T13:27:14+00:00"
+   "telecharge_le": "2026-11-23T15:22:47+00:00"
   },
   "senat_mandats": {
    "url": "https://data.senat.fr/data/senateurs/ODSEN_ELUSEN.csv",
-   "last_modified": "Sat, 21 Nov 2026 02:55:39 GMT",
+   "last_modified": "Mon, 23 Nov 2026 03:19:17 GMT",
    "taille": 513351,
    "sha256": "b4e397c67f98abe13613c3f5d175a1779c04c4edfcf9e0afd58a03d9dd85866c",
-   "telecharge_le": "2026-11-21T13:27:15+00:00"
+   "telecharge_le": "2026-11-23T15:22:48+00:00"
   },
   "an_scrutins_15": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/15/loi/scrutins/Scrutins_XV.json.zip",
@@ -117,14 +117,14 @@
   }
  },
  "comptes": {
-  "textes": 1096,
+  "textes": 1094,
   "scrutins": 18623,
   "positions_groupes": 206770,
-  "amendements": 19915,
+  "amendements": 19974,
   "groupes": 43,
-  "deputes": 1206,
-  "mandats": 2005,
-  "appartenances": 4417,
+  "deputes": 1207,
+  "mandats": 2006,
+  "appartenances": 4419,
   "mises_au_point": 7950,
   "scores_scrutins": 914,
   "scores_deputes": 14593,
@@ -132,8 +132,8 @@
   "en_cours": 208,
   "en_cours_lectures": 255,
   "en_cours_evenements": 78,
-  "en_cours_etats": 1096,
-  "en_cours_agenda": 190,
+  "en_cours_etats": 1094,
+  "en_cours_agenda": 191,
   "en_cours_alertes": 52,
   "votes": 2565018,
   "fichiers_votes": 98,
@@ -428,7 +428,7 @@
   }
  },
  "en_cours": {
-  "date_reference": "2026-11-21",
+  "date_reference": "2026-11-23",
   "inactivite_mois": 12,
   "debut": "2024-07-18"
  }
