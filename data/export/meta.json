@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07T16:07:24+00:00",
+ "genere_le": "2026-12-07T16:57:22+00:00",
  "sources": {
   "an_scrutins_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
@@ -10,10 +10,10 @@
   },
   "an_dossiers_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
-   "last_modified": "Mon, 07 Dec 2026 11:16:33 GMT",
-   "taille": 11570079,
-   "sha256": "7c8920b00f7256b93cea8c83802682f0ba5826fa20e7d32e0a11e5c52a0b9fda",
-   "telecharge_le": "2026-12-07T15:23:12+00:00"
+   "last_modified": "Mon, 07 Dec 2026 14:16:31 GMT",
+   "taille": 11570105,
+   "sha256": "1060fa7854332e5ec794ee8dcc7db7f3984f1cd8017f0dbc14670212e14c95fb",
+   "telecharge_le": "2026-12-07T16:55:25+00:00"
   },
   "an_amendements_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip",
@@ -53,10 +53,10 @@
   },
   "an_agenda_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
-   "last_modified": "Mon, 07 Dec 2026 05:40:46 GMT",
-   "taille": 9053515,
-   "sha256": "64bcfc84013bc20aed9a08d242b02cee3aaebfc1c3df290e1b235343c77b6e7d",
-   "telecharge_le": "2026-12-07T16:05:52+00:00"
+   "last_modified": "Mon, 07 Dec 2026 11:40:53 GMT",
+   "taille": 9059847,
+   "sha256": "51c109ebd4670cc9a90c562dca644a52870e65e032e72eaec565bf4062e4636f",
+   "telecharge_le": "2026-12-07T16:55:58+00:00"
   },
   "senat_dosleg": {
    "url": "https://data.senat.fr/data/dosleg/dosleg.zip",
