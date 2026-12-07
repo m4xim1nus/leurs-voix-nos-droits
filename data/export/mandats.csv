@@ -134,7 +134,7 @@ PM722644,PA331567,15,Eure-et-Loir,28,3,2017-06-18,2021-01-21,élections généra
 PM834864,PA331582,16,Eure-et-Loir,28,4,2022-06-19,2024-06-09,reprise de l'exercice du mandat d'un ancien membre du Gouvernement,Fin de législature
 PM722646,PA331582,15,Eure-et-Loir,28,4,2017-06-18,2022-06-21,élections générales,Fin de législature
 PM796455,PA331582,16,Eure-et-Loir,28,4,2022-06-19,2023-08-20,élections générales,Nomination comme membre du Gouvernement
-PM842639,PA331582,17,Eure-et-Loir,28,4,2024-07-07,,élections générales,
+PM842639,PA331582,17,Eure-et-Loir,28,4,2024-07-07,2026-11-30,élections générales,"Démission pour cause d’incompatibilité prévue aux articles LO 137, LO 137-1, LO 141 ou LO 141-1 du code électoral"
 PM722688,PA331835,15,Haute-Garonne,31,6,2017-06-18,2022-06-21,élections générales,Fin de législature
 PM796518,PA331835,16,Haute-Garonne,31,6,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM842624,PA331973,17,Gironde,33,5,2024-07-07,,élections générales,
@@ -1377,6 +1377,7 @@ PM842564,PA793624,17,Eure,27,4,2024-07-07,,élections générales,
 PM796443,PA793632,16,Eure,27,5,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM842627,PA793632,17,Eure,27,5,2024-07-07,,élections générales,
 PM826702,PA793644,16,Eure-et-Loir,28,4,2022-06-19,2024-02-11,remplacement d'un député nommé au Gouvernement,Reprise de l'exercice du mandat d'un ancien membre du Gouvernement
+PM889544,PA793644,17,Eure-et-Loir,28,4,2024-07-07,,"remplacement d'un député ayant démissionné pour cause d’incompatibilité prévue aux articles LO 137, LO 137-1, LO 141 ou LO 141-1 du code électoral",
 PM796464,PA793656,16,Drôme,26,2,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM842546,PA793656,17,Drôme,26,2,2024-07-07,,élections générales,
 PM842549,PA793664,17,Drôme,26,3,2024-07-07,,élections générales,
@@ -1538,8 +1539,8 @@ PM843137,PA794570,17,Oise,60,3,2024-07-07,,élections générales,
 PM879431,PA794578,17,Oise,60,4,2024-07-07,,remplacement d'un député en mission au-delà de 6 mois,
 PM797004,PA794582,16,Moselle,57,6,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM840300,PA794582,17,Moselle,57,6,2024-06-30,,élections générales,
-PM840303,PA794590,17,Moselle,57,7,2024-06-30,,élections générales,
 PM797007,PA794590,16,Moselle,57,7,2022-06-19,2024-06-09,élections générales,Fin de législature
+PM840303,PA794590,17,Moselle,57,7,2024-06-30,,élections générales,
 PM797010,PA794598,16,Moselle,57,8,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM843026,PA794598,17,Moselle,57,8,2024-07-07,,élections générales,
 PM797028,PA794626,16,Nord,59,3,2022-06-19,2024-06-09,élections générales,Fin de législature
@@ -1807,8 +1808,8 @@ PM843668,PA796062,17,Seine-Saint-Denis,93,3,2024-07-07,,élections générales,
 PM797832,PA796062,16,Seine-Saint-Denis,93,3,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM797835,PA796070,16,Réunion,974,7,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM843746,PA796070,17,Réunion,974,7,2024-07-07,,élections générales,
-PM840459,PA796078,17,Mayotte,976,1,2024-06-30,,élections générales,
 PM797838,PA796078,16,Mayotte,976,1,2022-06-19,2024-06-09,élections générales,Fin de législature
+PM840459,PA796078,17,Mayotte,976,1,2024-06-30,,élections générales,
 PM797844,PA796090,16,Paris,75,18,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM840372,PA796090,17,Paris,75,18,2024-06-30,,élections générales,
 PM843383,PA796106,17,Seine-Maritime,76,3,2024-07-07,,élections générales,
