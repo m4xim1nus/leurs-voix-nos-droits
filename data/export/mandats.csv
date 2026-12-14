@@ -560,7 +560,7 @@ PM722654,PA719412,15,Finistère,29,4,2017-06-18,2022-06-21,élections générale
 PM842651,PA719412,17,Finistère,29,4,2024-07-07,,élections générales,
 PM722656,PA719420,15,Doubs,25,3,2017-06-18,2022-06-21,élections générales,Fin de législature
 PM796560,PA719436,16,Gard,30,2,2022-06-19,2024-06-09,élections générales,Fin de législature
-PM840279,PA719436,17,Gard,30,2,2024-06-30,,élections générales,
+PM840279,PA719436,17,Gard,30,2,2024-06-30,2026-12-07,élections générales,"Démission pour cause d’incompatibilité prévue aux articles LO 137, LO 137-1, LO 141 ou LO 141-1 du code électoral"
 PM770316,PA719436,15,Gard,30,2,2017-06-18,2022-06-21,"remplacement d'un député ayant démissionné pour cause d’incompatibilité prévue aux articles LO 137, LO 137-1, LO 141 ou LO 141-1 du code électoral",Fin de législature
 PM722664,PA719440,15,Gard,30,3,2017-06-18,2022-06-21,élections générales,Fin de législature
 PM722666,PA719448,15,Gard,30,4,2017-06-18,2022-06-21,élections générales,Fin de législature
@@ -1411,6 +1411,7 @@ PM796548,PA793816,16,Finistère,29,6,2022-06-19,2024-06-09,élections générale
 PM842657,PA793816,17,Finistère,29,6,2024-07-07,,élections générales,
 PM796557,PA793832,16,Gard,30,1,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM842678,PA793832,17,Gard,30,1,2024-07-07,,élections générales,
+PM890481,PA793840,17,Gard,30,2,2024-06-30,,"remplacement d'un député ayant démissionné pour cause d’incompatibilité prévue aux articles LO 137, LO 137-1, LO 141 ou LO 141-1 du code électoral",
 PM796563,PA793844,16,Gard,30,3,2022-06-19,2024-06-09,élections générales,Fin de législature
 PM842681,PA793844,17,Gard,30,3,2024-07-07,2026-04-13,élections générales,"Démission pour cause d’incompatibilité prévue aux articles LO 137, LO 137-1, LO 141 ou LO 141-1 du code électoral"
 PM796566,PA793852,16,Gard,30,4,2022-06-19,2024-06-09,élections générales,Fin de législature

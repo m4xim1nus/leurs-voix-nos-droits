@@ -642,7 +642,7 @@ id,civ,prenom,nom,etat,type_appartenance,circonscription,departement,courriel
 21436Q,Mme,Marie-Ange,Rousselot,actif,,Français établis hors de France,099,ma.rousselot@senat.fr
 21460Q,M.,Alexandre,Basquin,actif,,Nord,59,a.basquin@senat.fr
 21461R,M.,Jean-Marc,Ruel,ancien,,Saint-Pierre-et-Miquelon,975,jm.ruel@senat.fr
-21470S,M.,Jean-Marc,Delia,actif,Apparenté,Alpes-Maritimes,06,
+21470S,M.,Jean-Marc,Delia,actif,Apparenté,Alpes-Maritimes,06,jm.delia@senat.fr
 21486B,M.,David,Margueritte,actif,,Manche,50,d.margueritte@senat.fr
 21510H,M.,Marc,Séné,actif,,Bas-Rhin,67,m.sene@senat.fr
 21512K,Mme,Paulette,Matray,actif,,Saône-et-Loire,71,p.matray@senat.fr
