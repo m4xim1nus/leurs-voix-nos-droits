@@ -486,7 +486,7 @@ id,civ,prenom,nom,etat,type_appartenance,circonscription,departement,courriel
 20038A,M.,Gilbert,Favreau,ancien,,Deux-Sèvres,79,g.favreau@senat.fr
 20040T,M.,Alain,Duffourg,actif,Rattaché,Gers,32,a.duffourg@senat.fr
 20042V,M.,François,Bonneau,actif,,Charente,16,f.bonneau@senat.fr
-20044X,M.,Stéphane,Sautarel,actif,,Cantal,15,s.sautarel@senat.fr
+20044X,M.,Stéphane,Sautarel,actif,Rattaché,Cantal,15,s.sautarel@senat.fr
 20046A,Mme,Marie-Claude,Varaillas,actif,,Dordogne,24,mc.varaillas@senat.fr
 20048C,M.,Jean,Hingray,actif,,Vosges,88,j.hingray@senat.fr
 20050V,Mme,Vanina,Paoli-Gagin,actif,,Aube,10,v.paoli-gagin@senat.fr
