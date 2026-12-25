@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-22T12:40:20+00:00",
+ "genere_le": "2026-12-25T12:16:49+00:00",
  "sources": {
   "an_scrutins_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-   "last_modified": "Tue, 22 Dec 2026 05:25:57 GMT",
+   "last_modified": "Fri, 25 Dec 2026 11:26:35 GMT",
    "taille": 32366141,
-   "sha256": "d7a350acd1ac5aeee16ed6e393d85de95d3caf1afbb6facec63e333bd59cbd0e",
-   "telecharge_le": "2026-12-22T12:38:39+00:00"
+   "sha256": "35fe43b986d69c1832ce9c5df0af9b2b584373b30b87d2c52cc0f6f44f16a98c",
+   "telecharge_le": "2026-12-25T12:13:56+00:00"
   },
   "an_dossiers_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/dossiers_legislatifs/Dossiers_Legislatifs.json.zip",
@@ -52,38 +52,38 @@
   },
   "an_agenda_17": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip",
-   "last_modified": "Tue, 22 Dec 2026 05:40:53 GMT",
-   "taille": 9271532,
-   "sha256": "1cba286f8c248a59513923d4e65fc74916dfa8bc6d131dbf925ead1074269bc7",
-   "telecharge_le": "2026-12-22T12:39:00+00:00"
+   "last_modified": "Fri, 25 Dec 2026 05:40:51 GMT",
+   "taille": 9275826,
+   "sha256": "9954df3cdac1bd44c14f900aa9d7fe2f40bb1c811ea99be8ec3a2f4c3189445f",
+   "telecharge_le": "2026-12-25T12:15:19+00:00"
   },
   "senat_dosleg": {
    "url": "https://data.senat.fr/data/dosleg/dosleg.zip",
-   "last_modified": "Tue, 22 Dec 2026 02:44:50 GMT",
-   "taille": 16540275,
-   "sha256": "cd313ff5cb9ac45700d8c54ee759acbc1501fddc18c5c67f2aec6230515a361a",
-   "telecharge_le": "2026-12-22T12:39:12+00:00"
+   "last_modified": "Fri, 25 Dec 2026 02:16:58 GMT",
+   "taille": 16542918,
+   "sha256": "6965f544a781f1a8d4f5556dd03ac63ada5eb004d6a0b8a5bc36899f0551b669",
+   "telecharge_le": "2026-12-25T12:15:36+00:00"
   },
   "senat_senateurs": {
    "url": "https://data.senat.fr/data/senateurs/ODSEN_GENERAL.csv",
-   "last_modified": "Tue, 22 Dec 2026 03:06:38 GMT",
-   "taille": 444610,
-   "sha256": "a2d71672605e8d0035a1a0fae89cfc83314456474803c0bce5436200cbb65c47",
-   "telecharge_le": "2026-12-22T12:39:12+00:00"
+   "last_modified": "Fri, 25 Dec 2026 02:49:30 GMT",
+   "taille": 444631,
+   "sha256": "107a1f68c2dbb38ac8c1d86a15946afeddb43263e81e44506d8ce3663e3090da",
+   "telecharge_le": "2026-12-25T12:15:36+00:00"
   },
   "senat_groupes": {
    "url": "https://data.senat.fr/data/senateurs/ODSEN_HISTOGROUPES.csv",
-   "last_modified": "Tue, 22 Dec 2026 03:06:38 GMT",
+   "last_modified": "Fri, 25 Dec 2026 02:49:30 GMT",
    "taille": 567797,
    "sha256": "dff9a3a906006294a7a15a26af75d0c1b6ee33f042cc8507495d716b0b3b83e5",
-   "telecharge_le": "2026-12-22T12:39:12+00:00"
+   "telecharge_le": "2026-12-25T12:15:37+00:00"
   },
   "senat_mandats": {
    "url": "https://data.senat.fr/data/senateurs/ODSEN_ELUSEN.csv",
-   "last_modified": "Tue, 22 Dec 2026 03:06:38 GMT",
+   "last_modified": "Fri, 25 Dec 2026 02:49:30 GMT",
    "taille": 513351,
    "sha256": "b4e397c67f98abe13613c3f5d175a1779c04c4edfcf9e0afd58a03d9dd85866c",
-   "telecharge_le": "2026-12-22T12:39:13+00:00"
+   "telecharge_le": "2026-12-25T12:15:37+00:00"
   },
   "an_scrutins_15": {
    "url": "https://data.assemblee-nationale.fr/static/openData/repository/15/loi/scrutins/Scrutins_XV.json.zip",
@@ -128,9 +128,9 @@
   "scores_scrutins": 914,
   "scores_deputes": 14593,
   "scores_groupes": 434,
-  "en_cours": 216,
-  "en_cours_lectures": 267,
-  "en_cours_evenements": 91,
+  "en_cours": 215,
+  "en_cours_lectures": 265,
+  "en_cours_evenements": 88,
   "en_cours_etats": 1106,
   "en_cours_agenda": 134,
   "en_cours_alertes": 62,
